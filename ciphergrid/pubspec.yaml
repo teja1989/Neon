@@ -1,0 +1,43 @@
+name: ciphergrid
+description: "CipherGrid — Cyberpunk-themed gamified Sudoku PWA & Android app."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Game engine
+  flame: ^1.37.0
+
+  # State management
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.3
+
+  # Immutable state models
+  freezed_annotation: ^3.1.0
+
+  # Local persistence
+  shared_preferences: ^2.5.4
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^5.0.0
+
+  # Code generation
+  build_runner: ^2.15.0
+  freezed: ^3.1.0
+  riverpod_generator: ^4.0.4
+  json_serializable: ^6.9.0
+
+flutter:
+  uses-material-design: true

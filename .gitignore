@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Flutter / Dart build artifacts
+ciphergrid/.dart_tool/
+ciphergrid/.pub-cache/
+ciphergrid/.pub/
+ciphergrid/build/
+ciphergrid/coverage/
+ciphergrid/**/*.g.dart
+ciphergrid/**/*.freezed.dart
+
+# Android build artifacts
+ciphergrid/android/app/debug/
+ciphergrid/android/app/profile/
+ciphergrid/android/app/release/
+ciphergrid/android/.gradle/
+ciphergrid/android/local.properties
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code (uncommit if team shares launch configs)
+.vscode/
+
+# Logs
+*.log
